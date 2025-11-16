@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-TraveloApplication<travelo>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "travelo.travelo.TraveloApplication",
+            "projectName": "travelo",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
